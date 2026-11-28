@@ -52,12 +52,4 @@ La sección 1.1 documenta la prioridad entre descarga directa, API y scraping. T
 - Mediana de calificación de **3,2** en pedidos tardíos y **3,8** en pedidos en plazo o anticipados.
 - **11.226** pedidos con diferencias de venta neta frente al agregado de ítems. Los importes se conservan en su granularidad y moneda de origen.
 
-## Reparto sugerido de la exposición
 
-| Tiempo | Diapositivas | Integrante | Qué explicar |
-|---|---|---|---|
-| 0:00–3:00 | 1–3 | Katherine Deina Nina Alejo | Presentar la pregunta, definir el denominador, explicar el origen y las claves de los CSV, y resumir las decisiones de limpieza. |
-| 3:00–6:30 | 4–6 | Carlos Pacha Córdova | Interpretar la caída en la calificación, comparar tasas y volúmenes por método y explicar por qué el ejemplo de normalización usa USD. |
-| 6:30–10:00 | 7–8 | Gabriel Marcelo Alejo Nina | Explicar la evidencia de calidad, distinguir el alcance del análisis logístico y proponer cómo validar el piloto de alertas. |
-
-En los cinco minutos de preguntas, explicar por qué se usan solo completados para logística, cómo se preserva el nivel pedido frente al nivel ítem y qué evidencia nueva haría falta para validar el piloto.
